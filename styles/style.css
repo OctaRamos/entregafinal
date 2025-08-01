@@ -1,0 +1,242 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Times New Roman' , sans-serif;
+    margin: 0;
+}
+
+h1{font-size: 3.5em;}
+
+h2{font-size: 2.7em;}
+
+h3{font-size: 2em;}
+
+h4{font-size: 1.7em;}
+
+p{font-size: 1.25em;}
+
+ul{list-style: none;}
+
+li{font-size: 1.5em;}
+
+button{
+    font-size: 1em;
+    font-weight: bolder;
+    padding: 10px 15px;
+    border-radius: 25px;
+    border: 1px solid rgb(0,0,0,0.5);
+    box-shadow: 2px 2px 2px rgb(0,0,0,0.5);
+    color: white;
+    background-color:rgb(33, 60, 141);
+}
+
+
+button:hover{
+    background-color:rgb(37, 72, 179);
+}
+
+.container{
+    max-width: 1400px;
+    margin: auto;
+}
+
+.somosnibe{
+    color: rgb(56, 56, 172);
+}
+
+header{
+    background-color: rgb(5, 5, 5);
+}
+
+header .logo{
+    margin: 0;
+    padding: 25px 30px;
+}
+
+header .container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header nav{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding-bottom: 25px;
+    font-size: 25px;
+}
+
+header a{
+    padding: 5px 12px;
+    text-decoration: none;
+    font-weight: bold;
+    color: whitesmoke;
+}
+
+header a:hover{
+    color: rgb(26, 61, 165);
+}
+
+#novedades{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 90vh;
+    color: whitesmoke;
+    background-image: linear-gradient(
+        0deg,
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    )
+    
+}
+
+#novedades h1{
+    color: whitesmoke;
+    padding-bottom: 20px;
+}
+
+#somosNibeInd .container{
+    display: flex;
+    flex-direction:column;
+    text-align: center;
+    justify-content: center;
+    padding: 100px;
+    background-color: rgb(0, 0, 0);
+}
+
+.imgsomosnibe{
+    padding: 15px 0px 5px 0px
+}
+
+.textcontainer{
+    color: whitesmoke;
+    text-align: center;
+    background-color: rgb(0, 0, 0);
+}
+
+#productosDestacados{
+    background-color: rgb(37, 76, 128);
+    color: whitesmoke;
+    text-align: center;
+}
+
+#productosDestacados .container{
+    padding: 150px 12px;
+}
+
+#productosDestacados p{
+    display: none;
+}
+
+#productosDestacados h3{
+    margin-top: 0;
+    padding-bottom:60px;
+    font-size: 2.7em;
+}
+
+#productosDestacados .carta{
+    background-position: center center;
+    background-size: cover;
+    padding: 50px;
+    margin: 12px;
+    border-radius: 15px;
+}
+
+.carta:first-child{
+    background-image: linear-gradient(
+        0deg,
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    ) 
+    ,url(../assets/portadabuzonike.jpg);
+}
+
+.carta:nth-child(2){
+    background-image: linear-gradient(
+        0deg,
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    )
+    ,url(../assets/portadapantalonadidas.jpg);
+}
+
+.carta:nth-child(3){
+    background-image: linear-gradient(
+        0deg,
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    )
+    ,url(../assets/portadapuma.jpg);
+}
+
+#contactanos{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(30,30,30);
+    color: whitesmoke;
+    height: 80vh;
+}
+
+#contactanos h5{
+    font-size: 7vh;
+    padding-bottom: 15px;
+}
+
+footer{
+    background-color: whitesmoke;
+}
+
+footer p{
+    margin: 0;
+    padding: 12px;
+    color: rgb(100, 100, 100);
+}
+
+footer .container{
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+@media (min-width: 720px){
+    
+    header{
+        position: fixed;
+        width: 100%;
+    }
+
+    header .container{
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    header nav{
+        flex-direction: row;
+        padding-bottom: 0;
+        padding-right: 20px;
+    }
+
+    #somosNibeInd .container{
+        display: flex;
+    }
+
+    #somosNibeInd .imgcontainer{
+        background-image: url(../assets/imgsomosnibe.jpg);
+    background-size: cover;
+    background-position: center center;
+    height: 500px;
+        width: 400px;
+    }
+}
+
